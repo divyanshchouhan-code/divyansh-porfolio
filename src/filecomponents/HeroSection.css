@@ -1,0 +1,176 @@
+.side1 {
+    /* background-color: aqua; */
+    height: 70vh;
+    color: #ffffff;
+}
+.name-heading {
+    font-size: 44px;
+}
+
+.highlighted-word {
+    color: #0bc7c0;
+}
+
+.tagline {
+    font-size: 30px;
+    font-weight: 500;
+}
+.about-description {
+    font-size: 18px;
+
+}
+.view-project-link {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+#resume-button {
+    margin-left: 30px;
+}
+
+.icon-container {
+    margin: 10px 10px 10px 10px;
+    font-size: 30px;
+}
+
+.icon-container:hover {
+    cursor: pointer;
+    color: #afafaf;
+}
+
+
+.side2 {
+    height: 70vh;
+    padding: 20px 40px;
+    
+}
+.side2 img {
+    height: 450px;
+    width: 280px;
+  border-radius: 50%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+.side2 img:hover {
+  transform: scale(1.05);
+}
+
+@media screen and (max-width: 1400px ){
+    .name-heading {
+        font-size: 2.2rem;
+    }
+    .profile-img {
+        margin-top: 70px;
+    }
+
+}
+
+@media screen and (max-width: 1200px){
+    .name-heading {
+        font-size: 1.8rem;
+    }
+    .tagline {
+        font-size: 1.4rem;
+    }
+}
+
+@media screen and (max-width: 1000px){
+        .about-description {
+            font-size: 1rem;
+        }
+}
+
+@media screen and (max-width: 890px){
+    .name-heading {
+        font-size: 1.5rem;
+    }
+    .tagline {
+        font-size: 1.1rem;
+    }
+}
+
+@media screen and (max-width: 770px){
+    .side1 {
+        height: 30vh;
+    }
+    .name-heading {
+        font-size: 2.5rem;
+    }
+    .tagline {
+        font-size: 2rem;
+    }
+    .about-description {
+        font-size: 1.5rem;
+    }
+
+    .side2 {
+        /* background-color: yellow; */
+        height: 100vh;
+    }
+    .profile-img {
+        margin-top: 350px;
+        /* margin-bottom: 350px; */
+    }
+}
+
+@media screen and (max-width: 600px){
+    .side1 {
+        height: 30vh;
+        margin-bottom: 60px;
+    }
+    .name-heading {
+        font-size: 2rem;
+    }
+    .tagline {
+        font-size: 1.6rem;
+    }
+    .about-description {
+        font-size: 1.3rem;
+    }
+    .side2 {
+        height: 70vh;
+    }
+    .profile-img {
+        margin-top: 200px;
+        margin-bottom: 150px;
+    }
+}
+
+@media screen and (max-width: 450px){
+    .side1 {
+        height: 30vh;
+        margin-bottom: 60px;
+    }
+    .name-heading {
+        font-size: 1.8rem;
+    }
+    .tagline {
+        font-size: 1.4rem;
+    }
+    .about-description {
+        font-size: 1.2rem;
+    }
+
+    .side2 {
+        height: 60vh;
+    }
+    .profile-img {
+        margin-top: 250px;
+        /* margin-bottom: 150px; */
+    }
+}
+
+@media screen and (max-width: 390px) {
+    .profile-img {
+        margin-top: 320px;
+    }
+    
+}
+
+@media screen and (max-width: 330px) {
+    .profile-img {
+        margin-top: 400px;
+    }
+    
+}
+

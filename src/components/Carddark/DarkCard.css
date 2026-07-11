@@ -1,0 +1,27 @@
+.dark-card-container {
+    font-size: 24px;
+    color: #ffffff;
+    padding: 10px 15px;
+    background-color: rgb(55, 55, 55);
+    box-shadow: 4px 5px 6px #0bc7c0;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 180px;
+    min-height: 140px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    transition: transform 0.3s ease;
+}
+.dark-card-icon-div {
+    font-size: 30px;
+    color: #03675b;
+}
+.dark-card-heading {
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffffff;
+}

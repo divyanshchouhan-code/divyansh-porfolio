@@ -1,0 +1,137 @@
+
+
+.navbar-css {
+    color: #0bc7c0;
+    display: flex;
+    /* justify-content: space-around; */
+    align-items: center;
+    
+}
+
+.navbar-logo{
+    width:60px;
+    height:60px;
+    border:3px solid #0bc7c0;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:26px;
+    font-weight:900;
+    font-family:'Montserrat',sans-serif;
+    color:#fff;
+    background:#111;
+    box-shadow:0 0 15px rgba(11,199,192,.4);
+}
+
+.navbar-css ul {
+    list-style: none;
+    width: 50%;
+    /* padding: 10px 20px; */
+    font-size: large;
+    margin-top: 5px;
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navbar-css ul:hover {
+    cursor: pointer;
+    
+}
+
+.navbar-css ul li {
+    position: relative;
+    transition: all 0.5s;
+
+}
+
+.navbar-css ul li:hover {
+    color: #67fcf7;
+    text-shadow: 0 0 10px #67fcf7, 0 0 20px #67fcf7, 0 0 30px #67fcf7, 0 0 40px #67fcf7;
+
+}
+
+li a {
+    text-decoration: none;
+    color: #0bc7c0;
+}
+.navbar-logo {
+    color: #0bc7c0;
+
+
+}
+
+.hamburger {
+    position: fixed;
+    /* top: 1rem; */
+    z-index: 100;
+    right: 1rem;
+    padding: 11px;
+    cursor: pointer;
+    display: none;
+    background-color: black;
+}
+
+.three-bars {
+    color: white;
+    border: none;
+}
+.close-icon {
+
+    color: white;
+}
+
+@media screen and (max-width: 1000px) {
+
+    .navbar-css {
+        padding: 0 1.5rem;
+        justify-content: space-between;
+    }
+
+    .ul-elements{
+        display: display;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 50%;
+        background-color: black;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: right 0.3s ease-in-out;
+    }
+  
+    .hamburger {
+        display: block;
+        position: relative; /* NOT fixed */
+        background: transparent;
+        border: none;
+    }
+
+    .ul-elements li {
+        margin: 20px 0;
+        font-size: 1.5rem;
+    }
+
+
+  
+  .ul-elements.active {
+        right: 0; 
+  }
+}
+
+@media screen and (max-width: 500px){
+    .ul-elements{
+        width: 40%;
+    }
+    .ul-elements li {
+        font-size: 1.2rem;
+    }
+    
+}

@@ -1,0 +1,40 @@
+.project-container {
+    margin-top: 100px;
+}
+
+.project-section-heading {
+    margin-bottom: 80px;
+}
+
+@media screen and (max-width: 500px) {
+    .project-container {
+        margin-top: 200px;
+    }
+
+    .project-section-heading {
+        margin-bottom: 60px;
+    }
+    
+}
+
+@media screen and (max-width: 380px) {
+    .project-container {
+        margin-top: 300px;
+    }
+
+    .project-section-heading {
+        margin-bottom: 40px;
+    }
+    
+}
+
+@media screen and (max-width: 300px) {
+    .project-container {
+        margin-top: 400px;
+    }
+
+    .project-section-heading {
+        margin-bottom: 20px;
+    }
+    
+}

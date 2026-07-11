@@ -1,0 +1,152 @@
+.contact-form-container {
+    width: 100%;
+    max-width: 500px;
+    height: 90vh;
+    color: white;
+    margin-top: 20px;
+    background-color: #0d0d0d;
+    box-shadow: 10px 10px 10px #0bc7c0;
+}
+
+.contact-form-container:hover {
+    box-shadow: 10px 10px 10px #c70b7c;
+}
+form {
+    width: 500px;
+}
+
+
+.any-query {
+    color: white;
+    
+}
+.contact-form-heading {
+    font-size: 2.4rem;
+    color: #0bc7c0;
+    font-weight: bolder;
+}
+
+
+
+
+.input-box {
+  width: 100%;
+  color: #ffffff;
+  padding: 10px 12px;
+  border: 2px solid rgb(255, 0, 187);
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  background-color: #0d0d0d;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.input-box:hover {
+    border: 2px solid #0bc7c0;
+    border-top: none;
+  border-left: none;
+  border-right: none;
+}
+
+.submit-message {
+    color: #ffffff;
+    background-color: green;
+    font-weight: 500;
+    padding: 10px;
+}
+.error-message {
+    color: red;
+    font-size: 15px;
+    margin-top: 3px;
+}
+
+@media screen and (max-width: 1240px){
+    .contact-form-container {
+        height: 80vh;
+    }
+}
+
+@media screen and (max-width: 1000px){
+    .contact-form-container {
+        height: 70vh;
+    }
+}
+
+@media screen and (max-width: 768px){
+    .contact-form-container {
+        height: 70vh;
+        padding: 15px;
+    }
+    .contact-form-heading {
+        font-size: 2.0rem;
+
+    }
+
+}
+
+@media screen and (max-width: 574px){
+    .contact-form-container {
+        width: 100%;
+        max-width: 400px;
+        height: 80vh;
+        box-shadow: 6px 6px 6px #0bc7c0;
+    }
+    .contact-form-heading {
+        font-size: 2.0rem;
+        padding: 10px 20px;
+
+    }
+    form {
+        width: 400px;
+        padding: 10px 20px;
+    }
+    
+}
+
+@media screen and (max-width: 450px){
+    .contact-form-container {
+        width: 100%;
+        max-width: 400px;
+        box-shadow: 6px 6px 6px #0bc7c0;
+    }
+    .contact-form-heading {
+        font-size: 1.5rem;
+        padding: 15px 30px;
+
+    }
+    form {
+        width: 350px;
+        padding: 15px 30px;
+    }
+    
+}
+
+@media screen and (max-width: 400px){
+
+    .contact-form-heading {
+        font-size: 1.5rem;
+        padding: 15px 30px;
+
+    }
+    form {
+        width: 300px;
+        padding: 15px 30px;
+    }
+    
+}
+
+@media screen and (max-width: 320px){
+
+    .contact-form-heading {
+        font-size: 1.5rem;
+        padding: 20px 40px;
+
+    }
+    form {
+        width: 300px;
+        padding: 20px 40px;
+    }
+    
+}

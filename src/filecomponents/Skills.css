@@ -1,0 +1,59 @@
+.photo-section {
+    height: 50vh;
+    /* background-color: aqua; */
+}
+
+.about-me-description {
+    height: 50vh;
+    /* background-color: blue; */
+}
+
+.about-me-heading {
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 400;
+}
+.who-am-i {
+    font-size: 30px;
+    color: #ffffff;
+    font-weight: 600;
+}
+.About-me-description {
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: 300;
+}
+.highlighted-word {
+    color: #0bc7c0;
+    font-weight: bold;
+}
+.bold-heading {
+    color: #ffffff;
+    font-weight: bold;
+}
+.skills-heading {
+    font-size: 25px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+@media screen and (max-width: 768px) {
+    .skill-container {
+        margin-top: 250px;
+        /* background-color: yellow; */
+    }
+    .about-me-heading {
+        margin-top: 100px;
+    }
+    
+}
+
+@media screen and (max-width: 600px) {
+    .skill-container {
+        margin-top: 200px;
+    }
+    .About-me-description {
+        margin-bottom: 100px;
+    }
+    
+}

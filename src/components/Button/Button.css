@@ -1,0 +1,29 @@
+.customButton {
+    font-size: 18px;
+    padding: 5px 10px;
+    color: #ffffff;
+    border-radius: 6px;
+    background-color: #159c8d;
+    border: none;
+
+}
+
+.customButton:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+.customButton::before {
+    background: linear-gradient(0deg,
+            transparent,
+            transparent 30%,
+            rgba(0, 255, 255, 0.3));
+    transform: rotate(-45deg);
+    transition: all 0.5s ease;
+    opacity: 0;
+}
+
+.customButton:hover::before {
+    opacity: 1;
+    transform: rotate(-45deg) translateY(100%);
+}
