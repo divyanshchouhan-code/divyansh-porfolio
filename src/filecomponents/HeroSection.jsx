@@ -11,7 +11,7 @@ import { motion } from "framer-motion";
 
 function HeroSection() {
   const handleClick = () => {
-    window.open("./public/Dc resume.pdf")
+    window.open("./public/Divyansh_Chouhan_Resume_2026_june.pdf")
   }
 
   const[open, setOpen] = useState(false)
